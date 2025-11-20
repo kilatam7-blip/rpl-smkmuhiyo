@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rekayasa Perangkat Lunak - SMK Muhammadiyah 1 Yogyakarta</title>
+
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Temukan karya dan inovasi jurusan Rekayasa Perangkat Lunak di SMK Muhammadiyah 1 Yogyakarta.">
+  <meta name="keywords" content="RPL, SMK Muhammadiyah 1 Yogyakarta, Rekayasa Perangkat Lunak, SMK Muhiyo, Pemrograman, Game, Website">
+  <meta property="og:title" content="RPL SMK Muhammadiyah 1 Yogyakarta" />
+  <meta property="og:description" content="Pelajari jurusan Rekayasa Perangkat Lunak dan temukan karya siswa SMK Muhiyo." />
+  <meta property="og:image" content="logo rpl.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://rplsmkmuhiyo.id" />
+  <link rel="icon" href="logo rpl.png" />
+
+  <!-- Fonts & AOS -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" role="navigation" aria-label="Main Navigation">
+    <div class="nav-container">
+      <div class="nav-left">
+        <img src="logo rpl.png" alt="Logo RPL SMK Muhiyo" class="logo-image">
+        <span class="brand-name">RPL SMK Muhiyo</span>
+      </div>
+
+      <div class="nav-right">
+        <ul class="nav-menu" id="nav-menu">
+          <li class="nav-item"><a href="index.html" class="nav-link active">Home</a></li>
+          <li class="nav-item"><a href="index.html#about" class="nav-link">Tentang</a></li>
+          <li class="nav-item"><a href="index.html#produk" class="nav-link">Produk</a></li>
+          <li class="nav-item dropdown">
+            <a href="#lainnya" class="nav-link dropdown-toggle">
+              Lainnya <span class="dropdown-arrow">▼</span>
+            </a>
+            <ul class="dropdown-menu">
+              <li><a href="prestasi.html" class="dropdown-link">Prestasi</a></li>
+              <li><a href="index.html#galeri" class="dropdown-link">Galeri</a></li>
+              <li><a href="jadwal.html" class="dropdown-link">Jadwal</a></li>
+              <li><a href="index.html#kontak" class="dropdown-link">Kontak</a></li>
+            </ul>
+          </li>
+        </ul>
+
+        <!--  Dark Mode Toggle -->
+        <div class="toggle-container" aria-label="Mode Gelap/Terang">
+          <input type="checkbox" id="dark-toggle" aria-label="Ubah mode gelap">
+          <label for="dark-toggle" class="toggle-label" aria-hidden="true">
+            <span class="toggle-ball"></span>
+          </label>
+        </div>
+
+        <!-- Hamburger Menu -->
+        <div class="hamburger" id="hamburger" aria-label="Menu navigasi" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+
+
+  <!-- JADWAL KEGIATAN -->
+  <section id="jadwal" class="section jadwal-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <h2>Kalender Kegiatan</h2>
+        <p>Jadwal event dan kegiatan RPL SMK Muhammadiyah 1 Yogyakarta</p>
+      </div>
+      <div class="calendar-container">
+        <div class="calendar-header" data-aos="fade-up">
+          <h3>Maret 2024</h3>
+          <div class="calendar-controls">
+            <button class="btn btn-outline prev-month">‹ Bulan Sebelumnya</button>
+            <button class="btn btn-outline current-month">Bulan Ini</button>
+            <button class="btn btn-outline next-month">Bulan Selanjutnya ›</button>
+          </div>
+        </div>
+        
+        <div class="events-list">
+          <div class="event-item" data-aos="fade-up" data-aos-delay="100">
+            <div class="event-type-indicator workshop"></div>
+            <div class="event-date">
+              <span class="event-day">8</span>
+              <span class="event-month">Dec</span>
+            </div>
+            <div class="event-details">
+              <h4>Class Meeting</h4>
+              <div class="event-meta">
+                <span>⏰ 7:00 - 12:00</span>
+                <span>📍 Lapangan Sekolah</span>
+              </div>
+              <p>class meeting yang diadakan di aula dan lapangan Sekolah</p>
+            </div>
+          </div>
+          
+          <div class="event-item" data-aos="fade-up" data-aos-delay="200">
+            <div class="event-type-indicator presentation"></div>
+            <div class="event-date">
+              <span class="event-day">5</span>
+              <span class="event-month">Dec</span>
+            </div>
+            <div class="event-details">
+              <h4>Presentasi Projek Akhir</h4>
+              <div class="event-meta">
+                <span>⏰ 9:00 - 13:00</span>
+                <span>📍 Lab Komputer</span>
+              </div>
+              <p>Presentasi projek akhir siswa kelas XI dihadapan guru</p>
+            </div>
+          </div>
+          
+          <div class="event-item" data-aos="fade-up" data-aos-delay="300">
+            <div class="event-type-indicator competition"></div>
+            <div class="event-date">
+              <span class="event-day">26</span>
+              <span class="event-month">Nov</span>
+            </div>
+            <div class="event-details">
+              <h4>Ulangan Akhir Semester</h4>
+              <div class="event-meta">
+                <span>⏰ Rabu26-jumat5</span>
+                <span>📍 Kelas Kejuruan</span>
+              </div>
+              <p>UAS ulangan akhir semester untuk para siswa smk muh1 yog</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="calendar-cta" data-aos="fade-up">
+        <p>Ingin mengetahui jadwal lebih lanjut? Hubungi admin untuk penjadwalan.</p>
+        <br>
+        <a href="index.html#kontak" class="btn btn-primary">hubungi Kami</a>
+      </div>
+      
+    </div>
+  </section> 
+
+
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-info">
+          <img src="logo rpl.png" alt="Logo RPL" class="footer-logo">
+          <h3>RPL SMK Muhiyo</h3>
+          <p>Menciptakan generasi digital yang kreatif dan inovatif melalui pendidikan rekayasa perangkat lunak berkualitas.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <a href="index.html">Home</a>
+          <a href="index.html#about">Tentang</a>
+          <a href="index.html#produk">Produk</a>
+          <a href="prestasi.html">Prestasi</a>
+          <a href="index.html#galeri">Galeri</a>
+          <a href="index.html#kontak">Kontak</a>
+          <a href="jadwal.html">Jadwal</a>
+        </div>
+        <div class="footer-social">
+          <h4>Follow Us</h4>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Facebook">📘</a>
+            <a href="#" class="social-link" aria-label="Instagram">📷</a>
+            <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+            <a href="https://linktr.ee/rplsmkmuhiyo" class="social-link" aria-label="Linktree" target="_blank">🔗</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 RPL SMK Muhammadiyah 1 Yogyakarta. Semua Hak Dilindungi.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Floating Button -->
+  <div class="whatsapp-widget" id="whatsappWidget">
+    <div class="whatsapp-header" id="whatsappHeader">
+      <div class="whatsapp-icon">💬</div>
+      <span>Butuh Bantuan?</span>
+      <div class="whatsapp-arrow">▲</div>
+    </div>
+    <div class="whatsapp-content" id="whatsappContent" style="display: none;">
+      <p>Halo! Ada yang bisa kami bantu?</p>
+      <button class="btn btn-whatsapp" id="whatsappButton" align="center">
+        💬 Chat via WhatsApp
+      </button>
+      <div class="whatsapp-info">
+        <small>Biasanya membalas dalam beberapa menit</small>
+      </div>
+    </div>
+  </div>
+
+  <!-- JS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

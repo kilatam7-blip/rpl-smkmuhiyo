@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rekayasa Perangkat Lunak - SMK Muhammadiyah 1 Yogyakarta</title>
+
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Temukan karya dan inovasi jurusan Rekayasa Perangkat Lunak di SMK Muhammadiyah 1 Yogyakarta.">
+  <meta name="keywords" content="RPL, SMK Muhammadiyah 1 Yogyakarta, Rekayasa Perangkat Lunak, SMK Muhiyo, Pemrograman, Game, Website">
+  <meta property="og:title" content="RPL SMK Muhammadiyah 1 Yogyakarta" />
+  <meta property="og:description" content="Pelajari jurusan Rekayasa Perangkat Lunak dan temukan karya siswa SMK Muhiyo." />
+  <meta property="og:image" content="logo rpl.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://rplsmkmuhiyo.id" />
+  <link rel="icon" href="logo rpl.png" />
+
+  <!-- Fonts & AOS -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" role="navigation" aria-label="Main Navigation">
+    <div class="nav-container">
+      <div class="nav-left">
+        <img src="logo rpl.png" alt="Logo RPL SMK Muhiyo" class="logo-image" style="width: 80px; height: 80px;">
+        <span class="brand-name">Rekayasa Perangkat Lunak <br> SMK Muhammadiyah 1 Yogyakarta</span>
+      </div>
+
+      <div class="nav-right">
+        <ul class="nav-menu" id="nav-menu">
+          <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+          <li class="nav-item"><a href="#about" class="nav-link">Tentang</a></li>
+          <li class="nav-item"><a href="#produk" class="nav-link">Produk</a></li>
+          <li class="nav-item dropdown">
+            <a href="#lainnya" class="nav-link dropdown-toggle">
+              Lainnya <span class="dropdown-arrow">▼</span>
+            </a>
+            <ul class="dropdown-menu">
+              <li><a href="prestasi.html" class="dropdown-link">Prestasi</a></li>
+              <li><a href="#galeri" class="dropdown-link">Galeri</a></li>
+              <li><a href="jadwal.html" class="dropdown-link">Jadwal</a></li>
+              <li><a href="#kontak" class="dropdown-link">Kontak</a></li>
+            </ul>
+          </li>
+        </ul>
+
+        <!--  Dark Mode Toggle -->
+        <div class="toggle-container" aria-label="Mode Gelap/Terang">
+          <input type="checkbox" id="dark-toggle" aria-label="Ubah mode gelap">
+          <label for="dark-toggle" class="toggle-label" aria-hidden="true">
+            <span class="toggle-ball"></span>
+          </label>
+        </div>
+
+        <!-- Hamburger Menu -->
+        <div class="hamburger" id="hamburger" aria-label="Menu navigasi" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="home" class="hero-section">
+    <div class="hero-content" data-aos="fade-up">
+      <h1>Bangun Masa Depanmu Bersama <span class="highlight">Rekayasa Perangkat Lunak</span></h1>
+      <p>Inovasi, Kreativitas, dan Teknologi di SMK Muhammadiyah 1 Yogyakarta</p>
+      <div class="hero-buttons">
+        <a href="#produk" class="btn btn-primary">Jelajahi Karya Kami</a>
+        <a href="#about" class="btn btn-secondary">Pelajari Lebih Lanjut</a>
+      </div>
+    </div>
+    <div class="hero-image" data-aos="fade-left">
+      <div class="code-animation">
+        <div class="code-window">
+          <div class="window-header">
+            <div class="window-dots">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <span class="window-title">developer.js</span>
+          </div>
+          <div class="code-content">
+            <pre>
+              <code>
+// Future Developer
+class SiswaRPL {
+  constructor() {
+    this.skills = ['Programming', 'Design', 'Problem Solving'];
+    this.portfolio = [];
+  }
+  
+  developProject(project) {
+    this.portfolio.push(project);
+    return "Success!";
+  }
+}
+
+const masaDepan = new SiswaRPL();
+masaDepan.developProject("Innovative App");
+              </code>
+            </pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <h2>Tentang RPL</h2>
+        <p>Jurusan yang mempersiapkan siswa menjadi profesional di bidang perangkat lunak</p>
+      </div>
+      <div class="about-content">
+        <div class="about-text" data-aos="fade-right">
+          <div class="feature-item">
+            <div class="feature-icon">🎯</div>
+            <h3>Tujuan</h3>
+            <p>Mencetak generasi yang mampu mengembangkan solusi digital inovatif, kompetitif, dan bermanfaat bagi masyarakat.</p>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">💡</div>
+            <h3>Visi</h3>
+            <p>Menjadi pusat unggulan dalam pendidikan rekayasa perangkat lunak yang menghasilkan lulusan berdaya saing global.</p>
+          </div>
+        </div>
+        <div class="about-stats" data-aos="fade-left">
+          <div class="stat-item">
+            <h4>70+</h4>
+            <p>Proyek Selesai</p>
+          </div>
+          <div class="stat-item">
+            <h4>50+</h4>
+            <p>Game Dibuat</p>
+          </div>
+          <div class="stat-item">
+            <h4>20+</h4>
+            <p>Website Development</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUK -->
+  <section id="produk" class="section produk-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <h2>Produk RPL</h2>
+        <p>Temukan hasil karya kreatif siswa kami dalam bentuk game dan website</p>
+      </div>
+      <div class="products-grid">
+        <div class="product-item" data-aos="fade-up" data-aos-delay="100">
+          <div class="product-icon">🎮</div>
+          <h3>Game Development</h3>
+          <p>Kami menciptakan berbagai game edukatif dan hiburan interaktif dengan teknologi terkini.</p>
+          <ul class="product-features">
+            <li>Game 2D & 3D</li>
+            <li>Platform Mobile & Desktop</li>
+            <li>Edukasi & Entertainment</li>
+          </ul>
+          <a href="https://linktr.ee/ummy90" target="_blank" class="btn btn-outline">Lihat Produk Game</a>
+        </div>
+        <div class="product-item" data-aos="fade-up" data-aos-delay="200">
+          <div class="product-icon">💻</div>
+          <h3>Website Development</h3>
+          <p>Kami mengembangkan website modern, fungsional, dan menarik untuk berbagai kebutuhan.</p>
+          <ul class="product-features">
+            <li>Website Responsive</li>
+            <li>E-commerce & Company Profile</li>
+            <li>Web Application</li>
+          </ul>
+          <a href="https://linktr.ee/aplikasiwebmuhiyo" target="_blank" class="btn btn-outline">Lihat Website</a>
+        </div>
+      </div>
+      <br><br>
+      <div class="achievements-cta" data-aos="fade-up">
+        <p>Ingin menggunakan produk/jasa RPL? cobalah langsung.</p>
+        <a href="https://linktr.ee/rplsmkmuhiyo" target="_blank" class="btn btn-outline">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Marketplace&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERI -->
+  <section id="galeri" class="section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <h2>Galeri Kegiatan</h2>
+        <p>Kegiatan siswa RPL dalam pengembangan kreativitas dan teknologi</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item" data-aos="zoom-in" data-aos-delay="100">
+          <img src="1.jpeg" alt="Kegiatan Pembelajaran">
+          <div class="gallery-overlay">
+            <h4>Pembelajaran</h4>
+          </div>
+        </div>
+        <div class="gallery-item" data-aos="zoom-in" data-aos-delay="200">
+          <img src="2.jpeg" alt="Workshop Programming" >
+          <div class="gallery-overlay">
+            <h4>Workshop</h4>
+          </div>
+        </div>
+        <div class="gallery-item" data-aos="zoom-in" data-aos-delay="300">
+          <img src="3.jpeg" alt="Presentasi Projek">
+          <div class="gallery-overlay">
+            <h4>Presentasi</h4>
+          </div>
+        </div>
+        <div class="gallery-item" data-aos="zoom-in" data-aos-delay="400">
+          <img src="4.jpeg" alt="Kegiatan Kelompok">
+          <div class="gallery-overlay">
+            <h4>Kolaborasi</h4>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!--ABOUT US-->
+  <section id="about-us" class="section about-us-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <h2>Tentang Kami</h2>
+        <p>Tim di balik pengembangan website RPL SMK Muhammadiyah 1 Yogyakarta</p>
+      </div>
+      <div class="team-grid">
+        <div class="team-member" data-aos="fade-up" data-aos-delay="100">
+          <img src="b662f745-171f-4d74-bc35-94d74a1c6f98.jpg" alt="Farid Banu" class="team-photo" loading="lazy">
+          <h3>Farid Banu</h3>
+          <p>Web Developer & Designer</p>
+        </div>
+
+        <div class="team-member" data-aos="fade-up" data-aos-delay="200">
+          <img src="raihan.jpg" alt="Raihan Iman" class="team-photo" loading="lazy">
+          <h3>Raihan Iman</h3>
+          <p>Content Creator & SEO Specialist</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KONTAK -->
+  <section id="kontak" class="section kontak-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <h2>Hubungi Kami</h2>
+        <p>Untuk informasi lebih lanjut, jangan ragu untuk menghubungi kami</p>
+      </div>
+      <div class="contact-content">
+        <div class="contact-info" data-aos="fade-right">
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div class="contact-text">
+              <h3>Alamat</h3>
+              <p>Jl. Nitikan Baru No.48, Sorosutan, Umbulharjo, Kota Yogyakarta</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">☎️</div>
+            <div class="contact-text">
+              <h3>Telepon</h3>
+              <p>(0274) 370850</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📧</div>
+            <div class="contact-text">
+              <h3>Email</h3>
+              <p>smkmuh1yk@yahoo.com</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">🕒</div>
+            <div class="contact-text">
+              <h3>Jam Operasional</h3>
+              <p>Senin - Jumat: 07:00 - 16:00</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="contact-form-container" data-aos="fade-left">
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="name">Nama Lengkap *</label>
+              <input type="text" id="name" name="name" required placeholder="Masukkan nama lengkap">
+              <span class="error-text" id="nameError"></span>
+            </div>
+            
+            <div class="form-group">
+              <label for="email">Email *</label>
+              <input type="email" id="email" name="email" required placeholder="email@contoh.com">
+              <span class="error-text" id="emailError"></span>
+            </div>
+            
+            <div class="form-group">
+              <label for="phone">Nomor Telepon/WhatsApp</label>
+              <input type="tel" id="phone" name="phone" placeholder="08xxxxxxxxxx">
+              <span class="error-text" id="phoneError"></span>
+            </div>
+            
+            <div class="form-group">
+              <label for="subject">Subjek *</label>
+              <input type="text" id="subject" name="subject" required placeholder="Subjek pesan">
+              <span class="error-text" id="subjectError"></span>
+            </div>
+            
+            <div class="form-group">
+              <label for="message">Pesan *</label>
+              <textarea id="message" name="message" required rows="5" placeholder="Tulis pesan Anda di sini..."></textarea>
+              <span class="error-text" id="messageError"></span>
+            </div>
+            
+            <button type="submit" class="btn btn-primary" id="submitBtn">
+              Kirim Pesan
+            </button>
+            
+            <div class="form-success" id="formSuccess" style="display: none;">
+              Pesan berhasil dikirim! Kami akan membalas segera.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-info">
+          <img src="logo rpl.png" alt="Logo RPL" class="footer-logo">
+          <h3>RPL SMK Muhiyo</h3>
+          <p>Menciptakan generasi digital yang kreatif dan inovatif melalui pendidikan rekayasa perangkat lunak berkualitas.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <a href="index.html">Home</a>
+          <a href="index.html#about">Tentang</a>
+          <a href="index.html#produk">Produk</a>
+          <a href="prestasi.html">Prestasi</a>
+          <a href="index.html#galeri">Galeri</a>
+          <a href="index.html#kontak">Kontak</a>
+          <a href="jadwal.html">Jadwal</a>
+        </div>
+        <div class="footer-social">
+          <h4>Follow Us</h4>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Facebook"><img src="fb.png" style="width: 45px;"></a>
+            <a href="#" class="social-link" aria-label="Instagram"><img src="ig.png" style="width: 50px;"></a>
+            <a href="https://linktr.ee/rplsmkmuhiyo" class="social-link" aria-label="Linktree" target="_blank">🔗</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 RPL SMK Muhammadiyah 1 Yogyakarta. Semua Hak Dilindungi.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Floating Button -->
+  <div class="whatsapp-widget" id="whatsappWidget">
+    <div class="whatsapp-header" id="whatsappHeader">
+      <div class="whatsapp-icon">💬</div>
+      <span>Butuh Bantuan?</span>
+      <div class="whatsapp-arrow">▲</div>
+    </div>
+    <div class="whatsapp-content" id="whatsappContent" style="display: none;">
+      <p>Halo! Ada yang bisa kami bantu?</p>
+      <button class="btn btn-whatsapp" id="whatsappButton" align="center">
+        💬 Chat via WhatsApp
+      </button>
+      <div class="whatsapp-info">
+        <small>Biasanya membalas dalam beberapa menit</small>
+      </div>
+    </div>
+  </div>
+
+  <!-- JS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
